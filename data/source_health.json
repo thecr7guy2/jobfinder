@@ -4,48 +4,48 @@
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-01T12:49:35Z"
+    "updated_at": "2026-12-02T13:21:17Z"
   },
   "tno": {
-    "last_seen_job_count": 0,
-    "consecutive_zero_job_runs": 1,
+    "last_seen_job_count": 3,
+    "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-01T12:49:35Z"
+    "updated_at": "2026-12-02T13:21:17Z"
   },
   "just_eat_takeaway": {
     "last_seen_job_count": 15,
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-01T12:49:35Z"
+    "updated_at": "2026-12-02T13:21:17Z"
   },
   "adyen": {
-    "last_seen_job_count": 13,
+    "last_seen_job_count": 15,
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-01T12:49:35Z"
+    "updated_at": "2026-12-02T13:21:17Z"
   },
   "abn_amro": {
     "last_seen_job_count": 6,
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-01T12:49:35Z"
+    "updated_at": "2026-12-02T13:21:17Z"
   },
   "ing": {
     "last_seen_job_count": 0,
-    "consecutive_zero_job_runs": 2,
+    "consecutive_zero_job_runs": 3,
     "failure_alerted": true,
     "failure_alerted_at": "2026-12-01T12:49:35Z",
-    "updated_at": "2026-12-01T12:49:35Z"
+    "updated_at": "2026-12-02T13:21:17Z"
   },
   "albert_heijn": {
     "last_seen_job_count": 0,
-    "consecutive_zero_job_runs": 62,
+    "consecutive_zero_job_runs": 63,
     "failure_alerted": true,
     "failure_alerted_at": "2026-11-06T04:00:56Z",
-    "updated_at": "2026-12-01T12:49:35Z"
+    "updated_at": "2026-12-02T13:21:17Z"
   }
 }
