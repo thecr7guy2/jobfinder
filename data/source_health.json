@@ -1,51 +1,51 @@
 {
   "booking_com": {
+    "last_seen_job_count": 1,
+    "consecutive_zero_job_runs": 0,
+    "failure_alerted": false,
+    "failure_alerted_at": null,
+    "updated_at": "2026-12-03T17:37:02Z"
+  },
+  "tno": {
     "last_seen_job_count": 2,
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-02T13:21:17Z"
-  },
-  "tno": {
-    "last_seen_job_count": 3,
-    "consecutive_zero_job_runs": 0,
-    "failure_alerted": false,
-    "failure_alerted_at": null,
-    "updated_at": "2026-12-02T13:21:17Z"
+    "updated_at": "2026-12-03T17:37:02Z"
   },
   "just_eat_takeaway": {
-    "last_seen_job_count": 15,
+    "last_seen_job_count": 14,
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-02T13:21:17Z"
+    "updated_at": "2026-12-03T17:37:02Z"
   },
   "adyen": {
     "last_seen_job_count": 15,
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-02T13:21:17Z"
+    "updated_at": "2026-12-03T17:37:02Z"
   },
   "abn_amro": {
     "last_seen_job_count": 6,
     "consecutive_zero_job_runs": 0,
     "failure_alerted": false,
     "failure_alerted_at": null,
-    "updated_at": "2026-12-02T13:21:17Z"
+    "updated_at": "2026-12-03T17:37:02Z"
   },
   "ing": {
     "last_seen_job_count": 0,
-    "consecutive_zero_job_runs": 3,
+    "consecutive_zero_job_runs": 4,
     "failure_alerted": true,
     "failure_alerted_at": "2026-12-01T12:49:35Z",
-    "updated_at": "2026-12-02T13:21:17Z"
+    "updated_at": "2026-12-03T17:37:02Z"
   },
   "albert_heijn": {
     "last_seen_job_count": 0,
-    "consecutive_zero_job_runs": 63,
+    "consecutive_zero_job_runs": 64,
     "failure_alerted": true,
     "failure_alerted_at": "2026-11-06T04:00:56Z",
-    "updated_at": "2026-12-02T13:21:17Z"
+    "updated_at": "2026-12-03T17:37:02Z"
   }
 }
